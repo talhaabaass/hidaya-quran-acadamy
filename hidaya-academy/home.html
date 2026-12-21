@@ -1,0 +1,729 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the Holy Quran online with certified male and female teachers. One-on-one live Tajweed, Noorani Qaida, Hifz and Nazra classes. Book a free trial.">
+  <meta name="theme-color" content="#163A70">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <title>Hadaya International Quran Academy — Guiding Hearts Through the Light of Quran</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Merriweather+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+ <style>
+*{box-sizing:border-box;margin:0;padding:0}
+.hero-wrap{container-type:inline-size}
+.hero{position:relative;width:100%;aspect-ratio:1899/828;overflow:hidden;color:#fff;
+  font-family:Tinos,"Times New Roman",serif;background:linear-gradient(90deg,#071f42 0%,#0b2e5c 40%,#0e386b 50%)}
+.hero-visual{position:absolute;top:0;right:0;width:53.4%;height:100%}
+.hero-visual img{width:100%;height:100%;object-fit:cover;display:block;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%);mask-image:linear-gradient(90deg,transparent,#000 3%)}
+
+/* Corner gold pattern */
+.corner{position:absolute;width:13cqw;height:13cqw;opacity:.35;border:.2cqw solid #e9c46a;
+  background:
+    repeating-linear-gradient(45deg,transparent 0 1.1cqw,#e9c46a 1.1cqw 1.18cqw),
+    repeating-linear-gradient(-45deg,transparent 0 1.1cqw,#e9c46a 1.1cqw 1.18cqw)}
+.corner.top{top:-6.5cqw;left:-6.5cqw;border-radius:50%}
+.corner.bottom{bottom:-7.5cqw;left:-7.5cqw;border-radius:50%}
+
+.hero-content{position:relative;z-index:1;width:52.6%;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;white-space:nowrap}
+
+.logo{display:flex;align-items:center;gap:1.6cqw;text-align:left}
+.logo svg{width:9.8cqw;color:#e9c46a}
+.logo h2{font-size:2.65cqw;line-height:1.3}
+.logo h2 span{display:block;color:#f0cc7a}
+
+.divider{display:flex;align-items:center;gap:.6cqw;margin-top:.8cqw;color:#e9c46a;font-size:2.2cqw;line-height:1}
+.divider::before,.divider::after{content:"";width:15.5cqw;height:1px;background:#e9c46a}
+
+.tagline{font-style:italic;font-size:1.65cqw;margin-top:.5cqw}
+h1{font-size:4.7cqw;line-height:1.2;margin-top:1.2cqw}
+h1 span{color:#f0cc7a}
+.description{font-style:italic;font-size:2.05cqw}
+
+.features{display:flex;margin-top:2.2cqw;list-style:none}
+.features li{display:flex;align-items:center;gap:1.1cqw;text-align:left;font-size:1.6cqw;line-height:1.2;padding:0 2.1cqw}
+.features li+li{border-left:1px solid #e9c46a}
+.features svg{width:3.4cqw;height:3.4cqw;flex:none;color:#e9c46a;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:1.4cqw;width:27.2cqw;height:4.6cqw;margin-top:2.2cqw;
+  border-radius:99px;background:linear-gradient(180deg,#fbe3a1,#d9a945);color:#0a2a55;font-weight:700;font-size:2.05cqw;
+  text-decoration:none;box-shadow:0 .5cqw 1.5cqw rgba(0,0,0,.35);transition:filter .2s}
+.cta:hover{filter:brightness(1.08)}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Mobile: text upar, picture neeche */
+@container (max-width:700px){
+  .hero{aspect-ratio:auto}
+  .hero-content{width:100%;height:auto;padding:28px 14px;white-space:normal}
+  .hero-visual{position:static;width:100%;height:auto}
+  .hero-visual img{height:auto;mask-image:none;-webkit-mask-image:none}
+  .corner{display:none}
+  .logo{gap:10px}
+  .logo svg{width:72px}
+  .logo h2{font-size:20px}
+  .divider{font-size:18px;margin-top:8px;gap:6px}
+  .divider::before,.divider::after{width:90px}
+  .tagline{font-size:15px;margin-top:6px}
+  h1{font-size:9cqw;margin-top:12px}
+  .description{font-size:16px}
+  .features{margin-top:18px}
+  .features li{flex-direction:column;text-align:center;gap:6px;font-size:13px;padding:0 10px}
+  .features svg{width:30px;height:30px}
+  .cta{width:100%;max-width:320px;height:50px;font-size:18px;margin-top:20px;gap:12px}
+}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- GLOBAL HEADER -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <a href="home.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <img src="images/hidaya-logo.jpeg" alt="Hadaya International Quran Academy logo" width="112" height="64" class="w-28 h-16 object-contain shrink-0">
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-gutter-lg" aria-label="Primary Navigation">
+        <a href="home.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary border-b-2 border-primary transition-colors duration-state-change py-1">Home</a>
+        <a href="about.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">About Us</a>
+        <div class="relative group">
+          <a href="coueses.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">
+            <span>Courses</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-64 z-50">
+            <div class="bg-surface rounded-md border border-outline-variant shadow-lg p-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">All Quran Courses</a>
+              <a href="coursrsdetail.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Quran with Tajweed</a>
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Noorani Qaida for Kids</a>
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Quran Memorization (Hifz)</a>
+            </div>
+          </div>
+        </div>
+        <a href="teacher.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Our Teachers</a>
+        <a href="pricing.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Pricing</a>
+        <a href="blog.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Blog</a>
+        <a href="contact-us.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="trial-clases.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded DEFAULT bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Free Trial Class</span>
+        </a>
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded DEFAULT border border-outline-variant bg-surface text-on-surface hover:bg-surface-light">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
+        <a href="home.html" class="px-gutter-sm py-2 rounded DEFAULT bg-primary-container text-on-primary-container text-label-lg">Home</a>
+        <a href="about.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">About Us</a>
+        <a href="coueses.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Courses</a>
+        <a href="teacher.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Our Teachers</a>
+        <a href="pricing.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Pricing</a>
+        <a href="blog.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Blog</a>
+        <a href="contact-us.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Contact Us</a>
+        <a href="trial-clases.html" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-3 rounded DEFAULT bg-primary text-on-primary text-label-lg">Free Trial Class</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO SECTION -->
+    
+<section class="hero">
+  <div class="corner top"></div>
+  <div class="corner bottom"></div>
+
+  <div class="hero-content">
+    <div class="logo">
+      <svg viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 66V38Q24 24 45 17Q56 12 60 4Q64 12 75 17Q96 24 98 38V66"/>
+        <path d="M66 23a11 11 0 1 0 3 18a9 9 0 0 1-3-18Z" fill="currentColor" stroke="none"/>
+        <path d="M60 58Q45 46 27 50V74Q45 70 60 82Q75 70 93 74V50Q75 46 60 58V82"/>
+        <path d="M10 82Q38 74 60 92Q82 74 110 82" stroke-width="4"/>
+      </svg>
+      <h2>Hidaya International <span>Quran Academy</span></h2>
+    </div>
+
+    <div class="divider" aria-hidden="true">۞</div>
+    <p class="tagline">Guiding Hearts Through the Light of Quran</p>
+    <h1>Learn <span>Quran</span> Online</h1>
+    <p class="description">With Expert Teachers, Anytime, Anywhere</p>
+
+    <ul class="features">
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><path d="M13 10l9 6-9 6Z" fill="currentColor"/></svg>Live<br>Classes</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12l14-6 14 6-14 6Z" fill="currentColor"/><path d="M8 16v7q8 6 16 0v-7M29 13v10"/></svg>Qualified<br>Teachers</li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="2"/><path d="M4 12h24M10 3v6M22 3v6M10 18h1M16 18h1M22 18h1M10 23h1M16 23h1M22 23h1"/></svg>Flexible<br>Schedule</li>
+    </ul>
+
+    <a href="trial-clases.html" class="cta">Start Your Free Trial <span aria-hidden="true">›</span></a>
+  </div>
+
+  <div class="hero-visual">
+    <img src="images/hero-scene.jpg" alt="Online Quran class on a laptop beside the Quran, with a mosque behind">
+  </div>
+</section>
+
+    <!-- ACADEMY STATISTICS -->
+    <section class="bg-secondary text-on-secondary py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg text-center">
+        <div class="flex flex-col gap-gutter-xs p-gutter-md">
+          <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-accent tabular-nums">[1,200+]</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Active International Students</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs p-gutter-md">
+          <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-accent tabular-nums">[45+]</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Certified Male &amp; Female Teachers</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs p-gutter-md">
+          <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-accent tabular-nums">[28+]</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Countries Worldwide</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs p-gutter-md">
+          <span data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-accent tabular-nums">[98%]</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Parent Satisfaction Rate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ACADEMY INTRODUCTION -->
+    <section class="bg-surface py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5">
+          <img loading="lazy" decoding="async" src="images/online-learning-setup.svg" alt="Online Quran learning setup in a peaceful home study" class="w-full h-80 object-cover rounded-lg border border-outline-variant shadow-sm">
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-wider">About Hadaya International Quran Academy</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary text-balance">
+            Nurturing a Lifelong Connection with the Book of Allah
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Founded to bridge the distance between busy Muslim households abroad and authentic Quranic scholarship, Hadaya International Quran Academy offers structured, compassionate instruction tailored to every age and proficiency level.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Whether your child is taking their first steps with Noorani Qaida or you are perfecting Tajweed and memorizing Surah by Surah, our one-on-one methodology ensures steady, measurable progress in a respectful Islamic environment.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="about.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded DEFAULT border border-primary text-primary hover:bg-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Read Our Story &amp; Mission</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED QURAN COURSES -->
+    <section id="courses" class="bg-surface-light py-section-sm lg:py-section-lg border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Curriculum</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Featured Quran Courses</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Structured programs for children, beginners, and adults seeking fluency, Tajweed mastery, and memorization.</p>
+          </div>
+          <a href="coueses.html" class="inline-flex items-center gap-1 text-label-lg text-primary hover:text-secondary">
+            <span>View All 10 Courses</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img loading="lazy" decoding="async" src="images/course-noorani-qaida.svg" alt="Child learning Noorani Qaida online" class="w-full h-48 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="inline-flex self-start px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 4–12 &amp; Beginners</span>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Noorani Qaida</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Build a rock-solid foundation in Arabic letters, Makharij, and joining words for confident Quran reading.</p>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+              <a href="trial-clases.html" class="flex-1 text-center px-gutter-md py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary transition-colors">Enroll Now</a>
+              <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant text-on-surface text-label-lg hover:bg-surface-light transition-colors">Details</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img loading="lazy" decoding="async" src="images/course-tajweed.svg" alt="Open Quran with Tajweed rules" class="w-full h-48 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="inline-flex self-start px-3 py-1 rounded-full bg-accent-container text-on-accent-container border border-accent text-label-md">Most Popular</span>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Quran with Tajweed</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Master rules of Noon Sakinah, Madd, and articulation points to recite the Quran as it was revealed.</p>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+              <a href="trial-clases.html" class="flex-1 text-center px-gutter-md py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary transition-colors">Enroll Now</a>
+              <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant text-on-surface text-label-lg hover:bg-surface-light transition-colors">Details</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img loading="lazy" decoding="async" src="images/course-hifz.svg" alt="Leather-bound Quran for Hifz memorization" class="w-full h-48 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="inline-flex self-start px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-label-md">Kids &amp; Adults</span>
+                <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Quran Memorization (Hifz)</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Structured daily Sabaq, Sabqi, and Manzil revision plans guided by certified Huffaz teachers.</p>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+              <a href="trial-clases.html" class="flex-1 text-center px-gutter-md py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary transition-colors">Enroll Now</a>
+              <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant text-on-surface text-label-lg hover:bg-surface-light transition-colors">Details</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUALIFIED QURAN TEACHERS -->
+    <section class="bg-surface py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Faculty</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Qualified Quran Teachers</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Dedicated male Qaris and female Qarias fluent in English, Arabic, and Urdu for clear communication.</p>
+          </div>
+          <a href="teacher.html" class="inline-flex items-center gap-1 text-label-lg text-primary hover:text-secondary">
+            <span>Meet All Teachers</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-light rounded-lg border border-outline-variant p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+            <img loading="lazy" decoding="async" src="images/teacher-yusuf.svg" alt="Qari Yusuf Al-Mansoor" class="w-28 h-28 rounded-full object-cover border-2 border-accent">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="inline-flex self-center px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Male Qari</span>
+              <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Qari Yusuf [Placeholder]</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-primary">[Ijazah &amp; Tajweed Certification Placeholder]</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">8+ years experience • English, Arabic • Tajweed &amp; Hifz</p>
+            </div>
+            <a href="teacher.html" class="mt-auto w-full py-2.5 rounded DEFAULT border border-primary text-primary text-label-lg hover:bg-primary hover:text-on-primary transition-colors">View Profile</a>
+          </article>
+
+          <article class="bg-surface-light rounded-lg border border-outline-variant p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+            <img loading="lazy" decoding="async" src="images/teacher-amina.svg" alt="Qaria Amina Rahman" class="w-28 h-28 rounded-full object-cover border-2 border-accent">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="inline-flex self-center px-3 py-0.5 rounded-full bg-accent-container text-on-accent-container text-label-md">Female Qaria</span>
+              <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Qaria Amina [Placeholder]</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-primary">[Islamic Studies &amp; Hifz Qualification Placeholder]</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">6+ years experience • English, Urdu • Kids Qaida &amp; Sisters</p>
+            </div>
+            <a href="teacher.html" class="mt-auto w-full py-2.5 rounded DEFAULT border border-primary text-primary text-label-lg hover:bg-primary hover:text-on-primary transition-colors">View Profile</a>
+          </article>
+
+          <article class="bg-surface-light rounded-lg border border-outline-variant p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+            <img loading="lazy" decoding="async" src="images/teacher-ibrahim.svg" alt="Qari Ibrahim Siddiqui" class="w-28 h-28 rounded-full object-cover border-2 border-accent">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="inline-flex self-center px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Male Qari</span>
+              <h3 data-design-text-token="headline-sm" class="font-body text-headline-sm text-on-surface">Qari Ibrahim [Placeholder]</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-primary">[Al-Azhar / Quranic Sciences Placeholder]</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10+ years experience • English, Arabic • Tafseer &amp; Translation</p>
+            </div>
+            <a href="teacher.html" class="mt-auto w-full py-2.5 rounded DEFAULT border border-primary text-primary text-label-lg hover:bg-primary hover:text-on-primary transition-colors">View Profile</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US & HOW IT WORKS -->
+    <section class="bg-surface-light py-section-sm lg:py-section-lg border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Our Promise</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Why Families Choose Hadaya</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">person_check</span>
+              <h3 class="text-title-md text-on-surface">1-on-1 Attention</h3>
+              <p class="text-body-md text-on-surface-variant">Every class is private and paced to the student&#39;s exact level.</p>
+            </div>
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">schedule</span>
+              <h3 class="text-title-md text-on-surface">Flexible Time Zones</h3>
+              <p class="text-body-md text-on-surface-variant">Morning, evening, and weekend slots for USA, UK, EU, and AU.</p>
+            </div>
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">diversity_3</span>
+              <h3 class="text-title-md text-on-surface">Female Teachers</h3>
+              <p class="text-body-md text-on-surface-variant">Dedicated Qarias for sisters and young children.</p>
+            </div>
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">assessment</span>
+              <h3 class="text-title-md text-on-surface">Monthly Reports</h3>
+              <p class="text-body-md text-on-surface-variant">Clear progress updates shared regularly with parents.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Simple Onboarding</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">How It Works</h2>
+          </div>
+          <div class="flex flex-col gap-gutter-md">
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-headline-sm">1</div>
+              <div>
+                <h3 class="text-title-md text-on-surface">Book Your Free Trial Class</h3>
+                <p class="text-body-md text-on-surface-variant">Choose your preferred course, teacher gender, and convenient time slot online.</p>
+              </div>
+            </div>
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-headline-sm">2</div>
+              <div>
+                <h3 class="text-title-md text-on-surface">Meet Your Assigned Qari / Qaria</h3>
+                <p class="text-body-md text-on-surface-variant">Attend a complimentary 30-minute evaluation and receive a tailored learning plan.</p>
+              </div>
+            </div>
+            <div class="bg-surface p-gutter-md rounded-md border border-outline-variant flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-accent text-on-accent flex items-center justify-center font-headline text-headline-sm">3</div>
+              <div>
+                <h3 class="text-title-md text-on-surface">Begin Weekly Quran Classes</h3>
+                <p class="text-body-md text-on-surface-variant">Select a monthly package and start your consistent Quranic journey from home.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING PLANS PREVIEW -->
+    <section class="bg-surface py-section-sm lg:py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Transparent Packages</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Flexible Monthly Plans</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">All plans include one-on-one live instruction, flexible rescheduling, and a free trial class.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-light rounded-lg border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-on-surface">Basic Plan</h3>
+              <p class="font-headline text-display-md text-secondary tabular-nums">[Fee Placeholder]</p>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>[2 Classes / Week Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>[30 Minutes / Class Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>Male or Female Teacher</span></li>
+              </ul>
+            </div>
+            <a href="admission-enrolment.html" class="w-full text-center py-3 rounded DEFAULT border border-primary text-primary text-label-lg hover:bg-primary hover:text-on-primary transition-colors">Enroll Now</a>
+          </article>
+
+          <article class="bg-secondary text-on-secondary rounded-lg border-2 border-accent p-gutter-lg flex flex-col justify-between gap-gutter-lg shadow-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h3 class="font-headline text-headline-md text-on-secondary">Standard Plan</h3>
+                <span class="px-3 py-0.5 rounded-full bg-accent text-on-accent text-label-md">Recommended</span>
+              </div>
+              <p class="font-headline text-display-md text-accent tabular-nums">[Fee Placeholder]</p>
+              <ul class="flex flex-col gap-gutter-sm text-body-md">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">check</span><span>[3 Classes / Week Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">check</span><span>[30–45 Minutes / Class Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">check</span><span>Monthly Progress Reports</span></li>
+              </ul>
+            </div>
+            <a href="admission-enrolment.html" class="w-full text-center py-3 rounded DEFAULT bg-accent text-on-accent text-label-lg hover:bg-accent-container transition-colors">Enroll Now</a>
+          </article>
+
+          <article class="bg-surface-light rounded-lg border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-on-surface">Premium Plan</h3>
+              <p class="font-headline text-display-md text-secondary tabular-nums">[Fee Placeholder]</p>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>[5 Classes / Week Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>[45–60 Minutes / Class Placeholder]</span></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span>Ideal for Hifz &amp; Intensive Tajweed</span></li>
+              </ul>
+            </div>
+            <a href="admission-enrolment.html" class="w-full text-center py-3 rounded DEFAULT border border-primary text-primary text-label-lg hover:bg-primary hover:text-on-primary transition-colors">Enroll Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDENT TESTIMONIALS -->
+    <section id="testimonials" class="bg-surface-light py-section-sm lg:py-section-lg border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Parent &amp; Student Stories</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Trusted by Families Worldwide</h2>
+          </div>
+          <a href="trial-clases.html" class="inline-flex items-center gap-1 text-label-lg text-primary hover:text-secondary">
+            <span>Join Them — Free Trial</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div data-carousel role="region" aria-roledescription="carousel" aria-label="Client reviews" tabindex="0" class="flex flex-col gap-gutter-lg focus:outline-none">
+          <div class="overflow-hidden -mx-2">
+            <div data-carousel-track class="flex items-stretch transition-transform duration-500 ease-out will-change-transform">
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;My two children look forward to their Noorani Qaida and Tajweed lessons every evening. The female teacher is patient and encouraging.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-nadia.svg" alt="Sister Nadia K." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Sister Nadia K. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">United Kingdom</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;As a working father in Texas, the flexible scheduling made it possible for me to resume my Hifz and Tajweed refinement.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-tariq.svg" alt="Brother Tariq M." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Brother Tariq M. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">United States</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;Clear communication, structured monthly reports, and genuine care for Islamic adab alongside Quran recitation.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-zayd.svg" alt="Brother Zayd A." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Brother Zayd A. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">Canada</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;The trial class convinced us right away. My daughter now reads with confidence and asks for her Quran time herself.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-sara.svg" alt="Sister Sara H." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Sister Sara H. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">Australia</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;Classes fit around my shifts, and my teacher corrects my makharij gently but precisely. Real progress in three months.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-omar.svg" alt="Brother Omar R." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Brother Omar R. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">Germany</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="basis-full md:basis-1/2 lg:basis-1/3 shrink-0 px-2" role="group" aria-roledescription="slide">
+              <article class="h-full bg-surface p-gutter-lg rounded-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-1 text-accent" aria-label="5 out of 5 stars"><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span></div>
+                    <span class="material-symbols-outlined text-accent text-headline-md" aria-hidden="true">format_quote</span>
+                  </div>
+                  <p class="text-body-md text-on-surface-variant">&ldquo;Professional, punctual, and kind. The progress updates help us follow what our son has learned each week.&rdquo;</p>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+                  <img src="images/avatar-maryam.svg" alt="Sister Maryam T." loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-accent">
+                  <div>
+                    <p class="text-title-md text-on-surface">Sister Maryam T. <span class="text-label-sm text-outline">(Sample)</span></p>
+                    <p class="text-label-md text-primary">United Kingdom</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <div data-carousel-dots class="flex items-center gap-2"></div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-carousel-prev aria-label="Previous reviews" class="w-11 h-11 inline-flex items-center justify-center rounded-full border border-outline-variant bg-surface text-primary hover:bg-primary hover:text-on-primary transition-colors"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span></button>
+              <button type="button" data-carousel-next aria-label="Next reviews" class="w-11 h-11 inline-flex items-center justify-center rounded-full border border-outline-variant bg-surface text-primary hover:bg-primary hover:text-on-primary transition-colors"><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ PREVIEW -->
+    <section class="bg-surface py-section-sm lg:py-section-lg">
+      <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-lg">
+        <div class="text-center flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase">Common Questions</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">Frequently Asked Questions</h2>
+        </div>
+
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+          <details open class="group bg-surface rounded-md border border-outline-variant overflow-hidden">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none hover:bg-surface-light">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">How do I book a Free Trial Class?</span>
+              <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-xs text-on-surface-variant border-t border-outline-variant bg-surface-light">
+              <p class="text-body-md">Click &#34;Book a Free Trial Class&#34;, fill out your preferred course, time zone, and teacher preference, and our coordinator will confirm your session.</p>
+            </div>
+          </details>
+          <details class="group bg-surface rounded-md border border-outline-variant overflow-hidden">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none hover:bg-surface-light">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Do you offer female teachers for sisters and children?</span>
+              <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-xs text-on-surface-variant border-t border-outline-variant bg-surface-light">
+              <p class="text-body-md">Yes. We have experienced female Qarias dedicated to teaching sisters and children in a comfortable, respectful environment.</p>
+            </div>
+          </details>
+          <details class="group bg-surface rounded-md border border-outline-variant overflow-hidden">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none hover:bg-surface-light">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">What equipment is needed for online Quran classes?</span>
+              <span class="material-symbols-outlined text-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-xs text-on-surface-variant border-t border-outline-variant bg-surface-light">
+              <p class="text-body-md">Only a laptop, tablet, or smartphone with a stable internet connection and a quiet space for learning.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="text-center">
+          <a href="faq.html" class="inline-flex items-center gap-1 text-label-lg text-primary hover:text-secondary">
+            <span>View All FAQs</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA BANNER -->
+    <section class="bg-primary text-on-primary py-section-sm">
+      <div class="max-w-5xl mx-auto px-gutter-md md:px-page-margin text-center flex flex-col items-center gap-gutter-md">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">Begin Your Family&#39;s Quranic Journey Today</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg max-w-prose">Experience a complimentary one-on-one session with our qualified teachers before choosing a plan.</p>
+        <div class="flex flex-wrap justify-center gap-gutter-md pt-gutter-xs">
+          <a href="trial-clases.html" class="px-gutter-lg py-3 rounded DEFAULT bg-accent text-on-accent text-label-lg hover:bg-accent-container transition-colors">Book a Free Trial Class</a>
+          <a href="contact-us.html" class="px-gutter-lg py-3 rounded DEFAULT border border-on-primary text-on-primary text-label-lg hover:bg-secondary transition-colors">Contact Academy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-secondary text-on-secondary pt-section-sm pb-gutter-lg">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-primary">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="6" y="6" width="28" height="28" rx="4" transform="rotate(45 20 20)" fill="#163A70"></rect>
+            <path d="M12 24.5C14.5 23 17.5 23 20 24.5C22.5 23 25.5 23 28 24.5V15.5C25.5 14 22.5 14 20 15.5C17.5 14 14.5 14 12 15.5V24.5Z" stroke="#D4AF37" stroke-width="1.75" stroke-linejoin="round"></path>
+            <path d="M20 15.5V24.5" stroke="#D4AF37" stroke-width="1.5"></path>
+          </svg>
+          <div>
+            <p class="font-headline text-headline-sm text-on-secondary leading-none">Hadaya</p>
+            <p class="text-label-md text-accent">International Quran Academy</p>
+          </div>
+        </div>
+        <p class="text-label-md text-accent italic">&#34;Guiding Hearts Through the Light of Quran&#34;</p>
+        <p class="text-body-md text-secondary-container">Serving Muslim families and learners worldwide with structured one-on-one online Quran, Tajweed, Hifz, and Islamic Studies classes.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Quick Links</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md">
+          <li><a href="home.html" class="hover:text-accent transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">About Us</a></li>
+          <li><a href="teacher.html" class="hover:text-accent transition-colors">Our Teachers</a></li>
+          <li><a href="pricing.html" class="hover:text-accent transition-colors">Pricing &amp; Packages</a></li>
+          <li><a href="home.html#testimonials" class="hover:text-accent transition-colors">Testimonials</a></li>
+          <li><a href="faq.html" class="hover:text-accent transition-colors">FAQ</a></li>
+          <li><a href="blog.html" class="hover:text-accent transition-colors">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Quran Courses</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md">
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Noorani Qaida</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Reading (Nazra)</a></li>
+          <li><a href="coursrsdetail.html" class="hover:text-accent transition-colors">Quran with Tajweed</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Memorization (Hifz)</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Translation &amp; Tafseer</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Basic Islamic Studies</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Contact Information</h3>
+        <p class="text-body-md">WhatsApp: <a href="https://wa.me/923014541098" target="_blank" rel="noopener" class="hover:text-accent transition-colors">+92 301 4541098</a></p>
+        <p class="text-body-md">Email: <a href="mailto:rajputskindar5@gmail.com" class="hover:text-accent transition-colors">rajputskindar5@gmail.com</a></p>
+        <a href="https://wa.me/923014541098" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded DEFAULT bg-accent text-on-accent text-label-lg hover:bg-accent-container transition-colors mt-1">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span>WhatsApp Us</span>
+        </a>
+        <div class="flex items-center gap-gutter-md pt-gutter-sm">
+          <a href="https://www.facebook.com/profile.php?id=61596851859469" target="_blank" rel="noopener" aria-label="Facebook" class="text-secondary-container hover:text-accent text-label-lg">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-md text-secondary-container">
+      <p>© 2026 Hadaya International Quran Academy. All rights reserved.</p>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="privacy.html" class="hover:text-accent transition-colors">Privacy Policy</a>
+        <a href="terms&condition.html" c lass="hover:text-accent transition-colors">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CTA -->
+  <a href="https://wa.me/923014541098" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-primary text-on-primary shadow-lg border border-accent hover:bg-secondary transition-colors">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline text-label-lg">WhatsApp</span>
+  </a>
+
+  
+
+  <script src="site.js"></script>
+</body></html>5

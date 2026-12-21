@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore all online Quran courses: Noorani Qaida, Tajweed, Hifz, Tafseer, translation and Islamic studies for kids and adults.">
+  <meta name="theme-color" content="#163A70">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <title>Quran Courses — Hadaya International Quran Academy</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Merriweather+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- GLOBAL HEADER -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <a href="home.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <img src="images/logo.svg" alt="Hadaya International Quran Academy logo" width="40" height="40" class="w-10 h-10 shrink-0">
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary leading-none">Hadaya</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary">International Quran Academy</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-gutter-lg" aria-label="Primary Navigation">
+        <a href="home.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Home</a>
+        <a href="about.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">About Us</a>
+        <div class="relative group">
+          <a href="coueses.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-body text-label-lg text-primary border-b-2 border-primary transition-colors duration-state-change py-1">
+            <span>Courses</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-64 z-50">
+            <div class="bg-surface rounded-md border border-outline-variant shadow-lg p-gutter-sm flex flex-col gap-gutter-xs">
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">All Quran Courses</a>
+              <a href="coursrsdetail.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Quran with Tajweed</a>
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Noorani Qaida for Kids</a>
+              <a href="coueses.html" class="px-gutter-sm py-2 rounded-sm hover:bg-surface-light text-body-md text-on-surface">Quran Memorization (Hifz)</a>
+            </div>
+          </div>
+        </div>
+        <a href="teacher.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Our Teachers</a>
+        <a href="pricing.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Pricing</a>
+        <a href="blog.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Blog</a>
+        <a href="contact-us.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="trial-clases.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded DEFAULT bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Free Trial Class</span>
+        </a>
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded DEFAULT border border-outline-variant bg-surface text-on-surface hover:bg-surface-light">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
+        <a href="home.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Home</a>
+        <a href="about.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">About Us</a>
+        <a href="coueses.html" class="px-gutter-sm py-2 rounded DEFAULT bg-primary-container text-on-primary-container text-label-lg">Courses</a>
+        <a href="teacher.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Our Teachers</a>
+        <a href="pricing.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Pricing</a>
+        <a href="blog.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Blog</a>
+        <a href="contact-us.html" class="px-gutter-sm py-2 rounded DEFAULT text-on-surface hover:bg-surface-light text-label-lg">Contact Us</a>
+        <a href="trial-clases.html" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-3 rounded DEFAULT bg-primary text-on-primary text-label-lg">Free Trial Class</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-secondary text-on-secondary py-section-sm lg:py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-sm">
+        <span class="text-label-md text-accent uppercase">10 Structured Programs</span>
+        <h1 class="font-headline text-display-md-mobile md:text-display-md text-on-secondary">Online Quran &amp; Islamic Courses</h1>
+        <p class="text-body-lg text-secondary-container max-w-2xl">Explore one-on-one courses tailored for children, beginners, and adults across every stage of Quranic learning.</p>
+      </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="bg-surface-light border-b border-outline-variant py-gutter-md">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter courses by audience">
+        <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full bg-primary text-on-primary text-label-lg">All Courses (10)</button>
+        <button type="button" data-filter="kids" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface hover:border-primary text-label-lg">For Kids &amp; Beginners</button>
+        <button type="button" data-filter="recitation" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface hover:border-primary text-label-lg">Tajweed &amp; Hifz</button>
+        <button type="button" data-filter="understanding" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface hover:border-primary text-label-lg">Translation &amp; Islamic Studies</button>
+      </div>
+    </section>
+
+    <!-- 10 COURSES GRID -->
+    <section class="bg-surface py-section-sm lg:py-section-lg">
+      <div id="courses-grid" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- 1. Noorani Qaida -->
+        <article data-category="kids" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-noorani-qaida.svg" alt="Noorani Qaida Course" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 4+ &amp; Beginners</span>
+              <h2 class="font-headline text-headline-md text-secondary">1. Noorani Qaida</h2>
+              <p class="text-body-md text-on-surface-variant">Step-by-step mastery of Arabic alphabets, harakaat, and letter joining for accurate early reading.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Letter recognition, Makharij basics, fluent word reading.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 2. Quran Reading -->
+        <article data-category="kids" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/hero-quran-rehal.svg" alt="Quran Reading Course" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 6+ &amp; Adults</span>
+              <h2 class="font-headline text-headline-md text-secondary">2. Quran Reading (Nazra)</h2>
+              <p class="text-body-md text-on-surface-variant">Develop smooth, confident Mushaf reading from Juz Amma through the complete Holy Quran.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Recitation fluency, stopping signs, consistent daily habit.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 3. Quran with Tajweed -->
+        <article data-category="recitation" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-tajweed.svg" alt="Quran with Tajweed Course" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-accent-container text-on-accent-container border border-accent text-label-md">Ages 7+ &amp; Adults</span>
+              <h2 class="font-headline text-headline-md text-secondary">3. Quran with Tajweed</h2>
+              <p class="text-body-md text-on-surface-variant">In-depth applied Tajweed covering Makharij, Sifaat, Noon/Meem Sakinah, and Madd rules.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Error-free articulation and melodious, measured recitation.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 4. Quran Memorization (Hifz) -->
+        <article data-category="recitation" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-hifz.svg" alt="Quran Memorization Hifz" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 6+ &amp; Adults</span>
+              <h2 class="font-headline text-headline-md text-secondary">4. Quran Memorization (Hifz)</h2>
+              <p class="text-body-md text-on-surface-variant">Structured Hifz program with daily Sabaq, Sabqi, and Manzil revision cycles.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Long-term retention, Juz-by-Juz mastery, Tajweed accuracy.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 5. Quran Translation -->
+        <article data-category="understanding" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-tajweed.svg" alt="Quran Translation Course" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 12+ &amp; Adults</span>
+              <h2 class="font-headline text-headline-md text-secondary">5. Quran Translation</h2>
+              <p class="text-body-md text-on-surface-variant">Understand word-by-word and contextual meanings of the Quranic verses in English.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Core Quranic vocabulary and deeper reflection in Salah.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 6. Quran Tafseer -->
+        <article data-category="understanding" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/mosque-courtyard.svg" alt="Quran Tafseer Course" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Teens &amp; Adults</span>
+              <h2 class="font-headline text-headline-md text-secondary">6. Quran Tafseer</h2>
+              <p class="text-body-md text-on-surface-variant">Explore classical exegesis, historical context (Asbab al-Nuzul), and practical guidance.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Authentic comprehension of Surahs and everyday application.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 7. Basic Islamic Studies -->
+        <article data-category="understanding" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/online-learning-setup.svg" alt="Basic Islamic Studies" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 5–16</span>
+              <h2 class="font-headline text-headline-md text-secondary">7. Basic Islamic Studies</h2>
+              <p class="text-body-md text-on-surface-variant">Foundational Aqeedah, Seerah of the Prophet (PBUH), Islamic manners, and pillars of Islam.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Strong Muslim identity, adab, and essential religious knowledge.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 8. Daily Duas and Salah -->
+        <article data-category="kids" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-noorani-qaida.svg" alt="Daily Duas and Salah" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 5–14 &amp; New Muslims</span>
+              <h2 class="font-headline text-headline-md text-secondary">8. Daily Duas &amp; Salah</h2>
+              <p class="text-body-md text-on-surface-variant">Learn Wudu, complete five daily prayers with meanings, and authentic Masnoon Duas.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Confident, accurate Salah and mindful daily supplications.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 9. Quran for Kids -->
+        <article data-category="kids" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-noorani-qaida.svg" alt="Quran for Kids" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Ages 4–12</span>
+              <h2 class="font-headline text-headline-md text-secondary">9. Quran for Kids</h2>
+              <p class="text-body-md text-on-surface-variant">Engaging, child-friendly 1-on-1 lessons combining Qaida, short Surahs, and Islamic stories.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Love for the Quran, joyful learning, steady reading progress.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+        <!-- 10. Quran for Adults -->
+        <article data-category="recitation" class="course-card bg-surface-light rounded-lg border border-outline-variant overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <img loading="lazy" decoding="async" src="images/course-hifz.svg" alt="Quran for Adults" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="self-start px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-md">Adults (18+)</span>
+              <h2 class="font-headline text-headline-md text-secondary">10. Quran for Adults</h2>
+              <p class="text-body-md text-on-surface-variant">Respectful, judgment-free private classes for adults starting from scratch or refining Tajweed.</p>
+              <p class="text-body-md text-on-surface"><strong>Objectives:</strong> Flexible scheduling, adult-paced fluency, confidence in recitation.</p>
+            </div>
+          </div>
+          <footer class="p-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center gap-gutter-sm">
+            <a href="trial-clases.html" class="flex-1 text-center py-2.5 rounded DEFAULT bg-primary text-on-primary text-label-lg hover:bg-secondary">Enroll Now</a>
+            <a href="coursrsdetail.html" class="px-gutter-md py-2.5 rounded DEFAULT border border-outline-variant bg-surface text-on-surface text-label-lg hover:bg-primary-container">Course Details</a>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-secondary text-on-secondary pt-section-sm pb-gutter-lg">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-primary">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="6" y="6" width="28" height="28" rx="4" transform="rotate(45 20 20)" fill="#163A70"></rect>
+            <path d="M12 24.5C14.5 23 17.5 23 20 24.5C22.5 23 25.5 23 28 24.5V15.5C25.5 14 22.5 14 20 15.5C17.5 14 14.5 14 12 15.5V24.5Z" stroke="#D4AF37" stroke-width="1.75" stroke-linejoin="round"></path>
+            <path d="M20 15.5V24.5" stroke="#D4AF37" stroke-width="1.5"></path>
+          </svg>
+          <div>
+            <p class="font-headline text-headline-sm text-on-secondary leading-none">Hadaya</p>
+            <p class="text-label-md text-accent">International Quran Academy</p>
+          </div>
+        </div>
+        <p class="text-label-md text-accent italic">&#34;Guiding Hearts Through the Light of Quran&#34;</p>
+        <p class="text-body-md text-secondary-container">Serving Muslim families and learners worldwide with structured one-on-one online Quran, Tajweed, Hifz, and Islamic Studies classes.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Quick Links</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md">
+          <li><a href="home.html" class="hover:text-accent transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">About Us</a></li>
+          <li><a href="teacher.html" class="hover:text-accent transition-colors">Our Teachers</a></li>
+          <li><a href="pricing.html" class="hover:text-accent transition-colors">Pricing &amp; Packages</a></li>
+          <li><a href="home.html#testimonials" class="hover:text-accent transition-colors">Testimonials</a></li>
+          <li><a href="faq.html" class="hover:text-accent transition-colors">FAQ</a></li>
+          <li><a href="blog.html" class="hover:text-accent transition-colors">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Quran Courses</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md">
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Noorani Qaida</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Reading (Nazra)</a></li>
+          <li><a href="coursrsdetail.html" class="hover:text-accent transition-colors">Quran with Tajweed</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Memorization (Hifz)</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Quran Translation &amp; Tafseer</a></li>
+          <li><a href="coueses.html" class="hover:text-accent transition-colors">Basic Islamic Studies</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-accent">Contact Information</h3>
+        <p class="text-body-md">Phone: [+1 (000) 000-0000 Placeholder]</p>
+        <p class="text-body-md">Email: info@hadayaquranacademy.com</p>
+        <a href="contact-us.html" class="inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded DEFAULT bg-accent text-on-accent text-label-lg hover:bg-accent-container transition-colors mt-1">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span>WhatsApp Us</span>
+        </a>
+        <div class="flex items-center gap-gutter-md pt-gutter-sm">
+          <a href="#" aria-label="Facebook" class="text-secondary-container hover:text-accent text-label-lg">Facebook</a>
+          <a href="#" aria-label="Instagram" class="text-secondary-container hover:text-accent text-label-lg">Instagram</a>
+          <a href="#" aria-label="YouTube" class="text-secondary-container hover:text-accent text-label-lg">YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-md text-secondary-container">
+      <p>© 2026 Hadaya International Quran Academy. All rights reserved.</p>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="privacy.html" class="hover:text-accent transition-colors">Privacy Policy</a>
+        <a href="terms&condition.html" class="hover:text-accent transition-colors">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CTA -->
+  <a href="https://wa.me/923014541098" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-primary text-on-primary shadow-lg border border-accent hover:bg-secondary transition-colors">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline text-label-lg">WhatsApp</span>
+  </a>
+
+  <a href="contact-us.html" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-primary text-on-primary shadow-lg border border-accent hover:bg-secondary"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span><span class="hidden sm:inline text-label-lg">WhatsApp</span></a>
+
+  <script src="site.js"></script>
+</body></html>
