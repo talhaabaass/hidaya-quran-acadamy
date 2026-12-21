@@ -3,7 +3,7 @@
 
   var whatsappNumber = '923014541098';
   var pageMap = {
-    'home/HomePage.html': 'home.html',
+    'home/HomePage.html': 'index.html',
     'about-us/AboutUs.html': 'about.html',
     'courses/Courses.html': 'coueses.html',
     'course-details/CourseDetails.html': 'coursrsdetail.html',
@@ -14,7 +14,7 @@
     'free-trial/FreeTrial.html': 'trial-clases.html',
     'admission/Admission.html': 'admission-enrolment.html',
     'faq/FAQ.html': 'faq.html',
-    'testimonials/Testimonials.html': 'home.html#testimonials',
+    'testimonials/Testimonials.html': 'index.html#testimonials',
     'privacy/PrivacyPolicy.html': 'privacy.html',
     'terms/TermsConditions.html': 'terms&condition.html'
   };
